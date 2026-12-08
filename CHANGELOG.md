@@ -1,5 +1,10 @@
 # Changelog
 
+# 6.7.1
+
+* Bug fix (no API change)
+  - Cap `pyarrow < 26.0.0`: pyarrow 26 requires NumPy 2 at import time (undeclared in its metadata), which breaks installs with NumPy 1.26 still allowed by our `numpy` range (e.g. with OpenFisca-Core < 44.6).
+
 # 6.7.0
 
 * Technical improvement
