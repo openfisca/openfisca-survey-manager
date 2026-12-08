@@ -13,13 +13,14 @@ clean:
 	find . -name '*.pyc' -exec rm \{\} \;
 
 deps:
-	pip install build twine
+	pip install --upgrade 'pip >= 25.1' build twine
 
 install: deps
 	@# Install OpenFisca-Survey-Manager for development.
 	@# `make install` installs the editable version of OpenFisca-Survey-Manager.
 	@# This allows contributors to test as they code.
-	pip install --editable .[dev,sas]
+	pip install --editable .[sas]
+	pip install --group dev
 
 build: clean deps
 	@# Install OpenFisca-Survey-Manager for deployment and publishing.
@@ -27,7 +28,8 @@ build: clean deps
 	@# of OpenFisca-Survey-Manager, the same we put in the hands of users and reusers.
 	python -m build
 	pip uninstall --yes OpenFisca-Survey-Manager
-	find dist -name "*.whl" -exec pip install {}[dev,sas] \;
+	find dist -name "*.whl" -exec pip install {}[sas] \;
+	pip install --group dev
 
 check-syntax-errors:
 	python -m compileall -q .

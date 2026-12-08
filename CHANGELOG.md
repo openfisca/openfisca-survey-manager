@@ -1,5 +1,13 @@
 # Changelog
 
+# 6.7.2
+
+* Technical changes
+  - Move `dev` from `[project.optional-dependencies]` to `[dependency-groups]` (PEP 735), so that `uv sync` installs it by default; with pip, use `pip install --group dev` (pip >= 25.1, now installed by `make deps`). The `dev` extra no longer exists.
+  - Restrict `requires-python` to `>= 3.9, < 3.14`.
+  - Adapt the `Makefile` (`install`, `build`) accordingly.
+  - Taken over from #397 by @guillett, rebased on 6.7.1.
+
 # 6.7.1
 
 * Bug fix (no API change)
