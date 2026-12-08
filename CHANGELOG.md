@@ -1,5 +1,10 @@
 # Changelog
 
+# 6.7.0
+
+* Technical improvement
+  - Allow OpenFisca-Core 45 and 46 (`openfisca-core >=44.6.0, < 47.0.0`) and recent pyarrow (`< 27.0.0`, security fixes in 23.0.1+). Lock file refreshed.
+
 # 6.6.2
 
 * Bug fix (no API change)
