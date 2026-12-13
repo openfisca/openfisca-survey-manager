@@ -1480,7 +1480,7 @@ def summarize_variable(
                 if value_type == Enum:
                     possible_values = variable_instance.possible_values
                     categories_by_index = dict(
-                        zip(range(len(possible_values._member_names_)), possible_values._member_names_)
+                        zip(range(len(possible_values._member_names_)), possible_values._member_names_, strict=False)
                     )
                     categories_type = pd.api.types.CategoricalDtype(
                         categories=possible_values._member_names_, ordered=True

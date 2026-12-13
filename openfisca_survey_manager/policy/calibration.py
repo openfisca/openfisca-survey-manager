@@ -288,7 +288,7 @@ class Calibration:
                 value if (filter_by == numpy.array(1.0) or all(filter_by)) else value[filter_by.astype(bool)]
             )
             categories = numpy.sort(numpy.unique(filtered_value))
-            target_by_category = dict(zip(categories, target.values()))
+            target_by_category = dict(zip(categories, target.values(), strict=False))
 
         if not self.margins_by_variable:
             self.margins_by_variable = {}

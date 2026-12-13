@@ -59,6 +59,7 @@ def test_inflate_scale():
     for threshold_2016, threshold_2015 in zip(
         parameters.taxes.social_security_contribution(2016).thresholds,
         parameters.taxes.social_security_contribution(2015).thresholds,
+        strict=False,
     ):
         assert threshold_2016 == threshold_2015 * 1.3
 
@@ -77,6 +78,7 @@ def test_inflate_scale_with_changing_number_of_brackets():
     for threshold_2017, threshold_2016 in zip(
         parameters.taxes.social_security_contribution(2017).thresholds,
         parameters.taxes.social_security_contribution(2016).thresholds,
+        strict=False,
     ):
         assert threshold_2017 == threshold_2016 * 1.3, f"{threshold_2017} != {threshold_2016 * 1.3}"
 
@@ -93,6 +95,7 @@ def test_inflate_start_instant_option():
         parameters.taxes.social_security_contribution("2023-06").thresholds,
         parameters.taxes.social_security_contribution("2023-07").thresholds,
         parameters.taxes.social_security_contribution(2022).thresholds,
+        strict=False,
     ):
         assert threshold_2023_07 == threshold_2022 * 1.3, f"{threshold_2023_07} != {threshold_2022 * 1.3}"
         assert threshold_2023_06 == threshold_2022, f"{threshold_2023_06} != {threshold_2022}"
