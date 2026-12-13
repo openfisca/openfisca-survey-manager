@@ -1,5 +1,11 @@
 # Changelog
 
+# 6.7.3
+
+* Bug fix (no API change)
+  - Importing `openfisca_survey_manager.policy.simulations` (hence `policy.*`) no longer emits the `DeprecationWarning` of `openfisca_survey_manager.utils`: `load_table` moves to `core.dataset` (as in OpenFisca-Data-Manager) and `do_nothing` is imported from `policy.legislation_asof`. `openfisca_survey_manager.utils.load_table` remains available (deprecated re-export). Reported in #406.
+  - Test: canonical `core.*` / `policy.*` modules import without any survey-manager `DeprecationWarning`.
+
 # 6.7.1
 
 * Bug fix (no API change)
