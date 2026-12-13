@@ -39,7 +39,7 @@ def create_input_dataframe(entities=1):
         "K": [2, 2, 2, 14, "K"],
     }
     for index, values in values_by_index.items():
-        df1.loc[index] = pd.Series(dict(zip(columns, values)))
+        df1.loc[index] = pd.Series(dict(zip(columns, values, strict=False)))
     df1["Z"] = df1.Z.astype(float)
     df1["X"] = df1.X.astype(float)
     df1["POND"] = df1.POND.astype(float)
@@ -87,7 +87,7 @@ def create_input_dataframe(entities=1):
             16: [2, 2, 3, 7, "K"],
         }
         for index, values in values_by_index2.items():
-            df2.loc[index] = pd.Series(dict(zip(columns2, values)))
+            df2.loc[index] = pd.Series(dict(zip(columns2, values, strict=False)))
 
         df = {"main_entity": df1, "target_entity_name": "main_entity", "second_entity": df2}
     return df
