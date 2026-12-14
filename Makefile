@@ -9,8 +9,6 @@ clean:
 
 deps:
 	pip install build twine
-	@# TEMPORARY until OpenFisca-Data-Manager and OpenFisca-Policy are on PyPI (remove before releasing 7.0.0).
-	pip install "OpenFisca-Data-Manager @ git+https://github.com/openfisca/openfisca-data-manager.git@main" "OpenFisca-Policy @ git+https://github.com/openfisca/openfisca-policy.git@main"
 
 install: deps
 	@# Install OpenFisca-Survey-Manager for development.

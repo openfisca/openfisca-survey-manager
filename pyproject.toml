@@ -58,12 +58,6 @@ dev = [
     'ruff',
 ]
 
-[tool.uv.sources]
-# Until both packages are on PyPI (used by uv only, not in the published metadata).
-# Local development against sibling checkouts: uv pip install --no-sources -e ../openfisca-data-manager -e ../openfisca-policy
-openfisca-data-manager = { git = "https://github.com/openfisca/openfisca-data-manager.git", branch = "main" }
-openfisca-policy = { git = "https://github.com/openfisca/openfisca-policy.git", branch = "main" }
-
 [tool.ruff]
 line-length = 119
 

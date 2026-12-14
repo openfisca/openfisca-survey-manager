@@ -11,9 +11,6 @@ resolution-markers = [
     "python_full_version < '3.10'",
 ]
 
-[manifest]
-overrides = [{ name = "openfisca-data-manager", editable = "../../openfisca-data-manager" }]
-
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
@@ -1926,7 +1923,7 @@ wheels = [
 [[package]]
 name = "openfisca-data-manager"
 version = "7.0.0"
-source = { editable = "../../openfisca-data-manager" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chardet" },
     { name = "configparser", version = "7.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -1944,33 +1941,21 @@ dependencies = [
     { name = "tables", version = "3.10.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.10.*'" },
     { name = "tables", version = "3.11.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "chardet", specifier = ">=5.1.0,<6.0" },
-    { name = "configparser", specifier = ">=5.3.0,<8.0" },
-    { name = "numpy", marker = "python_full_version < '3.11'", specifier = ">=1.24.2,<2.0" },
-    { name = "numpy", marker = "python_full_version < '3.13'", specifier = ">=1.26.0,<=3.0" },
-    { name = "numpy", marker = "python_full_version >= '3.13'", specifier = ">=2.1.0,<=3.0" },
-    { name = "openfisca-core", marker = "extra == 'dev'", specifier = ">=44.6.0,<47.0.0" },
-    { name = "pandas", specifier = ">=2.0.3,<3.0" },
-    { name = "pyarrow", specifier = ">=13.0.0,<26.0.0" },
-    { name = "pyreadstat", marker = "extra == 'sas'", specifier = ">=1.2.1,<1.3" },
-    { name = "pytest", marker = "extra == 'dev'" },
-    { name = "pytest-cov", marker = "extra == 'dev'" },
-    { name = "pytest-order", marker = "extra == 'dev'" },
-    { name = "pyxdg", specifier = ">=0.28,<0.29" },
-    { name = "pyyaml", specifier = ">=6.0,<7.0" },
-    { name = "ruff", marker = "extra == 'dev'" },
-    { name = "sas7bdat", marker = "extra == 'sas'", specifier = ">=2.2.3,<3.0" },
-    { name = "tables", specifier = ">=3.8.0,<4.0" },
+sdist = { url = "https://files.pythonhosted.org/packages/41/db/5f34de29c9f1d0a21c2af9e2c844bafa68e418e5ef5c7c405c908d6e0fc3/openfisca_data_manager-7.0.0.tar.gz", hash = "sha256:b27b72742b592f3405daea169231f9202e0bd532247829a8e865146a52b6b2ff", size = 183416, upload-time = "2026-12-14T17:48:40.94Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/67/59/0cca1598a40fe2dbf7b5dc8362bf6fb5cb9e2314402fd4c0e56e39b6fcd2/openfisca_data_manager-7.0.0-py3-none-any.whl", hash = "sha256:849640f714606151f218a7348e00936aeb30dcb9a64bcc4bc15d46c0aeda309c", size = 45186, upload-time = "2026-12-14T17:48:40.048Z" },
 ]
-provides-extras = ["dev", "sas"]
+
+[package.optional-dependencies]
+sas = [
+    { name = "pyreadstat" },
+    { name = "sas7bdat" },
+]
 
 [[package]]
 name = "openfisca-policy"
 version = "7.0.0"
-source = { editable = "../../openfisca-policy" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "humanize", version = "4.13.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "humanize", version = "4.16.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.10.*'" },
@@ -1988,32 +1973,15 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "weightedcalcs" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/d8/b6/1d5ce524b4ac5341b6e04254a2994730ef70905fd822f9d854a74cb521e0/openfisca_policy-7.0.0.tar.gz", hash = "sha256:206227f8d6aa0416eab64ef3a9af87c7774c8a2879bb0928dae4971e22221278", size = 296429, upload-time = "2026-12-14T17:50:25.648Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0c/d0/e2af9de1ab84824b372842affb540f9a09869f6ce79dae2197647f5e9db1/openfisca_policy-7.0.0-py3-none-any.whl", hash = "sha256:22277256d162b28d1d45962a317538ec2a4bbed0a19ed0932de32257d61c24a8", size = 117975, upload-time = "2026-12-14T17:50:24.514Z" },
+]
 
 [package.optional-dependencies]
 matching = [
     { name = "rpy2" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "humanize", specifier = ">=4.6.0,<5.0" },
-    { name = "numpy", marker = "python_full_version < '3.11'", specifier = ">=1.24.2,<2.0" },
-    { name = "numpy", marker = "python_full_version < '3.13'", specifier = ">=1.26.0,<=3.0" },
-    { name = "numpy", marker = "python_full_version >= '3.13'", specifier = ">=2.1.0,<=3.0" },
-    { name = "openfisca-core", specifier = ">=44.6.0,<47.0.0" },
-    { name = "openfisca-country-template", marker = "extra == 'dev'", specifier = ">=7.1.5,<8.0.0" },
-    { name = "openfisca-data-manager", git = "https://github.com/openfisca/openfisca-data-manager.git?branch=main" },
-    { name = "pandas", specifier = ">=2.0.3,<3.0" },
-    { name = "pytest", marker = "extra == 'dev'" },
-    { name = "pytest-cov", marker = "extra == 'dev'" },
-    { name = "pytest-order", marker = "extra == 'dev'" },
-    { name = "rpy2", marker = "extra == 'matching'", specifier = ">=3.5.10,<4.0" },
-    { name = "ruff", marker = "extra == 'dev'" },
-    { name = "scipy", specifier = ">=1.10.1,<2.0" },
-    { name = "tabulate", marker = "extra == 'dev'", specifier = ">=0.9.0,<0.10.0" },
-    { name = "weightedcalcs", specifier = ">=0.1.2,<0.2.0" },
-]
-provides-extras = ["matching", "dev"]
 
 [[package]]
 name = "openfisca-survey-manager"
@@ -2049,7 +2017,7 @@ matching = [
     { name = "openfisca-policy", extra = ["matching"] },
 ]
 sas = [
-    { name = "openfisca-data-manager" },
+    { name = "openfisca-data-manager", extra = ["sas"] },
 ]
 
 [package.metadata]
@@ -2057,10 +2025,10 @@ requires-dist = [
     { name = "isort", marker = "extra == 'casd'" },
     { name = "openfisca-core", specifier = ">=44.6.0,<47.0.0" },
     { name = "openfisca-country-template", marker = "extra == 'dev'", specifier = ">=7.1.5,<8.0.0" },
-    { name = "openfisca-data-manager", editable = "../../openfisca-data-manager" },
-    { name = "openfisca-data-manager", extras = ["sas"], marker = "extra == 'sas'", editable = "../../openfisca-data-manager" },
-    { name = "openfisca-policy", editable = "../../openfisca-policy" },
-    { name = "openfisca-policy", extras = ["matching"], marker = "extra == 'matching'", editable = "../../openfisca-policy" },
+    { name = "openfisca-data-manager", specifier = ">=7.0.0,<8.0.0" },
+    { name = "openfisca-data-manager", extras = ["sas"], marker = "extra == 'sas'", specifier = ">=7.0.0,<8.0.0" },
+    { name = "openfisca-policy", specifier = ">=7.0.0,<8.0.0" },
+    { name = "openfisca-policy", extras = ["matching"], marker = "extra == 'matching'", specifier = ">=7.0.0,<8.0.0" },
     { name = "pytest", marker = "extra == 'casd'" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "ruff", marker = "extra == 'casd'" },
@@ -2772,6 +2740,37 @@ wheels = [
 ]
 
 [[package]]
+name = "pyreadstat"
+version = "1.2.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pandas" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b1/7e/25f1e328accc41726ada3bb88bd701e17a14ddbf7ab124d181d4e4075783/pyreadstat-1.2.9.tar.gz", hash = "sha256:bc4ff137b70013869727926867cf3c175ac56fd4e4a1d0e4317b559d8487ee4f", size = 565303, upload-time = "2025-05-17T10:33:11.089Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a3/c5/32a6919fe00e8d4eaf9293414da0db59c52a5d3a2a2c7c7aa86fcb761dda/pyreadstat-1.2.9-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:78e4166126473c4429f17264c165d5cd0b6ea700d3fcbcaa76859826e7da61c2", size = 591701, upload-time = "2025-05-17T10:32:13.289Z" },
+    { url = "https://files.pythonhosted.org/packages/ae/6b/bb342640be14062a37565679c944acec5aa441c146714a458ecc99e8cd81/pyreadstat-1.2.9-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:319ea675ba47b49a64e9dc28944d4366adb063c3f77a46c6961a720361ddd8a1", size = 586448, upload-time = "2025-05-17T10:32:16.926Z" },
+    { url = "https://files.pythonhosted.org/packages/f6/3f/3e8c6932446a658258c7183059e8fa7f0f9a2f13cc1f5b6240af8f8829bb/pyreadstat-1.2.9-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:bda5a38f76e14c551333cb39488ece4f3e1e26161b16d0662f34c75e1505f2af", size = 591007, upload-time = "2025-05-17T10:32:19.82Z" },
+    { url = "https://files.pythonhosted.org/packages/83/a6/b23ac91588eb664c802f1fb8ee422e562232b5de37b705cea6acfe764b4e/pyreadstat-1.2.9-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a5bd3dad326ac798a3d9a1c44935362e5e751316b7a965caa769a55673501302", size = 626271, upload-time = "2025-05-17T10:32:22.473Z" },
+    { url = "https://files.pythonhosted.org/packages/90/10/2f4a052da83d62be9e1ffce592edcf340bb78016cf405f7def62e41a2a45/pyreadstat-1.2.9-cp310-cp310-win_amd64.whl", hash = "sha256:4c304316748035fdf3b759a45e385d629b4b0f28c56a84fb66e4e68d673d729b", size = 2396727, upload-time = "2025-05-17T10:32:27.541Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/83/696ddbb71c180bb5c3a08d6919b0e547ec0986292572f528c25eeaf03c53/pyreadstat-1.2.9-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:d64f75eb110e5a2d47b3a800088a986e52dede4ba235e61296d49771c823fe25", size = 580631, upload-time = "2025-05-17T10:32:29.994Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/db/0b35ae8e6f43184806bf70037670c0469225718e0ee6778e8cf7731c3731/pyreadstat-1.2.9-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:eb465a04996749650bbc471ee2bdc8405f1440ffc54b50108c50eedb1e4300ca", size = 578733, upload-time = "2025-05-17T10:32:32.162Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/c1/efb1f05570c1c0f715cfbf76b719153f52f0cf7950bd71aedbf52f48fe91/pyreadstat-1.2.9-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:20eb85cb162612aa30ab2ffafda90fd6bc243aedec66101e4639644ab843efdd", size = 586248, upload-time = "2025-05-17T10:32:34.613Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/14/fd48259edfb01e33a37635250a04d75a191e3714c56093089c6a8bbd6ad5/pyreadstat-1.2.9-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:9b17458e0ea63b399c0bd08645d8859f7c53b191c5463dc891b2dbad167b8cbb", size = 617677, upload-time = "2025-05-17T10:32:36.869Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/27/a919731092492263da67161466c4971b3a22bbb38bec1a714849d71c90af/pyreadstat-1.2.9-cp311-cp311-win_amd64.whl", hash = "sha256:aac614c2a6b67d81c585230dbe2493acb21e0a796dd8a8171362a6eba06bab6d", size = 2399296, upload-time = "2025-05-17T10:32:40.159Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/dd/e8a18d1c46f369d73751da0a4fc023751eebca364543970a94562fe2011e/pyreadstat-1.2.9-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:5a6ddca6f163b8085ff3ca451a1282ea7cf8aca41361b2b3ad17512d533baa4c", size = 612864, upload-time = "2025-05-17T10:32:43.12Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/a6/6a0440d74b403e956e3644ceb24fe485540fbefeed7a7d9e9127ee2c8219/pyreadstat-1.2.9-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:37778a5011b89aa5394f9ab62907ce7a31458628a86e1ec7e2ef918aa982923b", size = 612105, upload-time = "2025-05-17T10:32:45.264Z" },
+    { url = "https://files.pythonhosted.org/packages/92/f3/cc57167643a8d2ce283ae04d11742b317f990a565223a629e1e0010ea9b3/pyreadstat-1.2.9-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:12ba3e801c5c96a26fa2d640c6a506d8a0824bb7fb40d04fe10cb88a23b7a121", size = 627581, upload-time = "2025-05-17T10:32:47.74Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/ed/1e29bbe1d74fb0a226101fe9eae672e99f2eedf39f7f4788e7a4dfa5cada/pyreadstat-1.2.9-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a68650f381c3d28e50234b6a5487f86bd4ae4aeed035f881acff2f5567a79df6", size = 659123, upload-time = "2025-05-17T10:32:49.884Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/11/1a7982ec191cb8e591978fb360c7ced3077ebcddcea1ade144d28044f498/pyreadstat-1.2.9-cp312-cp312-win_amd64.whl", hash = "sha256:2ac0c92aec8fff4e05767ac9b9713b87dc5349244b9b2007095ac7a21fbee08b", size = 2387510, upload-time = "2025-05-17T10:32:53.563Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/f5/cea5d3eb7e599ebb61c17e7f3baa756b884c5646c1314d46b0a6254bdf9c/pyreadstat-1.2.9-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:6f79035db902c7551c11fd1d96fac010a34a7f03e7acc4c2c3c98e297d3e9c30", size = 612319, upload-time = "2025-05-17T10:32:55.892Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/8f/c9a123afb4dddd65a513386b5ce170a38ffa89678c5d68c465c445c2273a/pyreadstat-1.2.9-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:32824454b92f33b70a02f92995c0bbafe4d9f25afaf592db242ee33fea74d386", size = 611790, upload-time = "2025-05-17T10:32:58.531Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/51/467031fc1c074e313c0946702b40581bc772d25585525b97a4ecf1b19a84/pyreadstat-1.2.9-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:35ea2c6fd421c49e4d65e1956d24a2a66620e4fc54dcc2bbb4a91e91cf73ff70", size = 627207, upload-time = "2025-05-17T10:33:00.82Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/8b/635a4f7e5cfa75f450db76f94cf3825b38d85a00745638288af56f8328bf/pyreadstat-1.2.9-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:f8037fa2cf2b210d713f7e6d94f4bd0050b269cb989386283e703c26f75eae8b", size = 658571, upload-time = "2025-05-17T10:33:03.272Z" },
+    { url = "https://files.pythonhosted.org/packages/13/c0/be18a495f8db2b92f57ecfc176b61b806c03bbc8b733cdfd0cedbdb1f120/pyreadstat-1.2.9-cp313-cp313-win_amd64.whl", hash = "sha256:45697a370502fc2a2d102b4643c1211966e410bdff98e0f287eac26943653bc9", size = 2391467, upload-time = "2025-05-17T10:33:08.4Z" },
+]
+
+[[package]]
 name = "pytest"
 version = "8.4.2"
 source = { registry = "https://pypi.org/simple" }
@@ -3147,6 +3146,18 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/4a/3c/dd60b73985aa3fbbb6f65f12eb733ed84b27107f8fd0a4af31e2e480084e/ruff-0.17.7-py3-none-win32.whl", hash = "sha256:d2527c1c60390bea5673730609244654bec120c9360071ea1b1669b95302f884", size = 10071245, upload-time = "2026-12-10T16:23:49.226Z" },
     { url = "https://files.pythonhosted.org/packages/bf/cf/b7bba7a55c40b09c01cff8fe0da5ba57a60b6033274f5c667ad29214d009/ruff-0.17.7-py3-none-win_amd64.whl", hash = "sha256:ce9915aa189ff1155a9c63b3fd65127735e7b1c7029cea164fed28e26088df3a", size = 10498656, upload-time = "2026-12-10T16:23:51.684Z" },
     { url = "https://files.pythonhosted.org/packages/9c/64/e14116aa82a3e2e5feb818f4f7d5cacc368b27b853726528218934ce5c51/ruff-0.17.7-py3-none-win_arm64.whl", hash = "sha256:cc801abca6532236c7786cb54197dad6b173157af6e4da5b48706e25e2693b9d", size = 9991573, upload-time = "2026-12-10T16:23:54.246Z" },
+]
+
+[[package]]
+name = "sas7bdat"
+version = "2.3.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "six" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d5/3c/37d38dbbdce403007d26c6e9ca9582d7c847f58f9ba49a27195cb4067c5d/sas7bdat-2.3.0.tar.gz", hash = "sha256:ed8bfe652c7e8bb8e8db788da5680fdbe1dada2361ee00fb7eeda032e7388f3d", size = 20730, upload-time = "2026-08-24T22:06:49.972Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e0/83/3d5f251650ea1bcb2c765a6de73f3b61cc4d9db4fd536d26cc436db6428a/sas7bdat-2.3.0-py3-none-any.whl", hash = "sha256:a3146912a0a6a10769b48c1a13ae54d696f938f8c1a65c551a70dd8f2c704f10", size = 17682, upload-time = "2026-08-24T22:06:48.628Z" },
 ]
 
 [[package]]
