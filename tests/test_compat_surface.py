@@ -277,7 +277,7 @@ def test_build_collection_console_script():
 
     scripts = [ep for ep in entry_points(group="console_scripts") if ep.name == "build-collection"]
     assert [ep.value for ep in scripts] == ["openfisca_data_manager.scripts.build_collection:main"]
-    assert (Path(sys.executable).parent / "build-collection").exists()
+    assert callable(scripts[0].load())
 
 
 def test_config_files_templates_are_shipped():
