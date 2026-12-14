@@ -1,0 +1,3876 @@
+{
+ "modules": {
+  "openfisca_survey_manager": {
+   "all": [
+    "SurveyConfigError",
+    "SurveyIOError",
+    "SurveyManagerError"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "SurveyConfigError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyConfigError"
+    },
+    "SurveyIOError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyIOError"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "exceptions": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.exceptions"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.aggregates": {
+   "all": [
+    "AbstractAggregates"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractAggregates": {
+     "defined_in": "openfisca_survey_manager.policy.aggregates",
+     "kind": "class",
+     "qualname": "AbstractAggregates"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.calibration": {
+   "all": [
+    "Calibration"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Calibration": {
+     "defined_in": "openfisca_survey_manager.policy.calibration",
+     "kind": "class",
+     "qualname": "Calibration"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.calmar": {
+   "all": [
+    "calmar",
+    "check_calmar"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "check_calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "check_calmar"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.coicop": {
+   "all": [
+    "CoicopLevel",
+    "Literal",
+    "Path",
+    "annotations",
+    "build_coicop_level_nomenclature",
+    "build_raw_coicop_nomenclature",
+    "divisions",
+    "legislation_directory",
+    "log",
+    "logging",
+    "openfisca_survey_manager_location",
+    "pd",
+    "sub_levels"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "CoicopLevel": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Literal"
+    },
+    "Literal": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Literal"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "build_coicop_level_nomenclature": {
+     "defined_in": "openfisca_survey_manager.policy.coicop",
+     "kind": "function",
+     "qualname": "build_coicop_level_nomenclature"
+    },
+    "build_raw_coicop_nomenclature": {
+     "defined_in": "openfisca_survey_manager.policy.coicop",
+     "kind": "function",
+     "qualname": "build_raw_coicop_nomenclature"
+    },
+    "divisions": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "legislation_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "sub_levels": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.common": {
+   "all": [
+    "asof",
+    "do_nothing",
+    "inflate_parameter_leaf",
+    "inflate_parameters",
+    "parameters_asof",
+    "variables_asof"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "asof"
+    },
+    "do_nothing": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "do_nothing"
+    },
+    "inflate_parameter_leaf": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameter_leaf"
+    },
+    "inflate_parameters": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameters"
+    },
+    "parameters_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "parameters_asof"
+    },
+    "variables_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "variables_asof"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.config": {
+   "all": [
+    "Config"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Config": {
+     "defined_in": "openfisca_survey_manager.configuration.models",
+     "kind": "class",
+     "qualname": "Config"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.config_files_templates": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {},
+   "package": true
+  },
+  "openfisca_survey_manager.configuration": {
+   "all": [
+    "Config",
+    "config_ini",
+    "default_config_files_directory",
+    "is_in_ci",
+    "openfisca_survey_manager_location",
+    "private_run_with_data",
+    "test_config_files_directory"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Config": {
+     "defined_in": "openfisca_survey_manager.configuration.models",
+     "kind": "class",
+     "qualname": "Config"
+    },
+    "config_ini": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "is_in_ci": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "models": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.configuration.models"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "paths": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.configuration.paths"
+    },
+    "private_run_with_data": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "test_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.configuration.models": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Config": {
+     "defined_in": "openfisca_survey_manager.configuration.models",
+     "kind": "class",
+     "qualname": "Config"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "configparser": {
+     "kind": "module",
+     "target": "configparser"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.configuration.paths": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "BaseDirectory": {
+     "kind": "module",
+     "target": "xdg.BaseDirectory"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "config_ini": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "file": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "france_data_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "is_in_ci": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "os": {
+     "kind": "module",
+     "target": "os"
+    },
+    "private_run_with_data": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "sys": {
+     "kind": "module",
+     "target": "sys"
+    },
+    "taxipp_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "test_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.core": {
+   "all": [
+    "NoMoreDataError",
+    "Survey",
+    "SurveyCollection",
+    "Table"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "NoMoreDataError": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "NoMoreDataError"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "Table": {
+     "defined_in": "openfisca_survey_manager.core.table",
+     "kind": "class",
+     "qualname": "Table"
+    },
+    "dataset": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.core.dataset"
+    },
+    "survey": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.core.survey"
+    },
+    "table": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.core.table"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.core.dataset": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Config": {
+     "defined_in": "openfisca_survey_manager.configuration.models",
+     "kind": "class",
+     "qualname": "Config"
+    },
+    "List": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "List"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "SurveyConfigError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyConfigError"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "collections": {
+     "kind": "module",
+     "target": "collections"
+    },
+    "configparser": {
+     "kind": "module",
+     "target": "configparser"
+    },
+    "contextlib": {
+     "kind": "module",
+     "target": "contextlib"
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "json": {
+     "kind": "module",
+     "target": "json"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "os": {
+     "kind": "module",
+     "target": "os"
+    },
+    "tempfile": {
+     "kind": "module",
+     "target": "tempfile"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.core.input_data": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "configparser": {
+     "kind": "module",
+     "target": "configparser"
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "periods": {
+     "kind": "module",
+     "target": "openfisca_core.periods"
+    },
+    "set_table_in_survey": {
+     "defined_in": "openfisca_survey_manager.core.input_data",
+     "kind": "function",
+     "qualname": "set_table_in_survey"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.core.survey": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "List": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "List"
+    },
+    "NoMoreDataError": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "NoMoreDataError"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyIOError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyIOError"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "TYPE_CHECKING": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Table": {
+     "defined_in": "openfisca_survey_manager.core.table",
+     "kind": "class",
+     "qualname": "Table"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "admissible_source_formats": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "collections": {
+     "kind": "module",
+     "target": "collections"
+    },
+    "harmonize_data_frame_columns": {
+     "defined_in": "openfisca_survey_manager.processing.harmonization",
+     "kind": "function",
+     "qualname": "harmonize_data_frame_columns"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pa": {
+     "kind": "module",
+     "target": "pyarrow"
+    },
+    "pandas": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "pq": {
+     "kind": "module",
+     "target": "pyarrow.parquet"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    },
+    "source_format_by_extension": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "yaml": {
+     "kind": "module",
+     "target": "yaml"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.core.table": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "SurveyIOError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyIOError"
+    },
+    "TYPE_CHECKING": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Table": {
+     "defined_in": "openfisca_survey_manager.core.table",
+     "kind": "class",
+     "qualname": "Table"
+    },
+    "UniversalDetector": {
+     "defined_in": "chardet.universaldetector",
+     "kind": "class",
+     "qualname": "UniversalDetector"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "clean_data_frame": {
+     "defined_in": "openfisca_survey_manager.processing.cleaning",
+     "kind": "function",
+     "qualname": "clean_data_frame"
+    },
+    "collections": {
+     "kind": "module",
+     "target": "collections"
+    },
+    "csv": {
+     "kind": "module",
+     "target": "csv"
+    },
+    "datetime": {
+     "kind": "module",
+     "target": "datetime"
+    },
+    "errno": {
+     "kind": "module",
+     "target": "errno"
+    },
+    "gc": {
+     "kind": "module",
+     "target": "gc"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "os": {
+     "kind": "module",
+     "target": "os"
+    },
+    "pandas": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "pq": {
+     "kind": "module",
+     "target": "pyarrow.parquet"
+    },
+    "read_sas": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_sas"
+    },
+    "read_spss": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_spss"
+    },
+    "reader_by_source_format": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    },
+    "write_table_to_hdf5": {
+     "defined_in": "openfisca_survey_manager.io.hdf",
+     "kind": "function",
+     "qualname": "write_table_to_hdf5"
+    },
+    "write_table_to_parquet": {
+     "defined_in": "openfisca_survey_manager.io.writers",
+     "kind": "function",
+     "qualname": "write_table_to_parquet"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.exceptions": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "SurveyConfigError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyConfigError"
+    },
+    "SurveyIOError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyIOError"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.google_colab": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "configparser": {
+     "kind": "module",
+     "target": "configparser"
+    },
+    "create_raw_data_ini": {
+     "defined_in": "openfisca_survey_manager.google_colab",
+     "kind": "function",
+     "qualname": "create_raw_data_ini"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.io": {
+   "all": [
+    "read_sas",
+    "read_spss",
+    "read_dbf"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "read_dbf": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_dbf"
+    },
+    "read_sas": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_sas"
+    },
+    "read_spss": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_spss"
+    },
+    "readers": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.io.readers"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.io.hdf": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "write_table_to_hdf5": {
+     "defined_in": "openfisca_survey_manager.io.hdf",
+     "kind": "function",
+     "qualname": "write_table_to_hdf5"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.io.readers": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "DataFrame": {
+     "defined_in": "pandas.core.frame",
+     "kind": "class",
+     "qualname": "DataFrame"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "read_dbf": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_dbf"
+    },
+    "read_sas": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_sas"
+    },
+    "read_spss": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_spss"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.io.writers": {
+   "all": [
+    "write_table_to_hdf5",
+    "write_table_to_parquet"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "write_table_to_hdf5": {
+     "defined_in": "openfisca_survey_manager.io.hdf",
+     "kind": "function",
+     "qualname": "write_table_to_hdf5"
+    },
+    "write_table_to_parquet": {
+     "defined_in": "openfisca_survey_manager.io.writers",
+     "kind": "function",
+     "qualname": "write_table_to_parquet"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.matching": {
+   "all": [
+    "List",
+    "Optional",
+    "Path",
+    "Union",
+    "annotations",
+    "config_files_directory",
+    "log",
+    "logging",
+    "nnd_hotdeck",
+    "nnd_hotdeck_using_feather",
+    "nnd_hotdeck_using_rpy2",
+    "np",
+    "openfisca_survey_manager_location",
+    "pd"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "List": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "List"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "nnd_hotdeck": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck"
+    },
+    "nnd_hotdeck_using_feather": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck_using_feather"
+    },
+    "nnd_hotdeck_using_rpy2": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck_using_rpy2"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.paths": {
+   "all": [
+    "config_ini",
+    "default_config_files_directory",
+    "is_in_ci",
+    "openfisca_survey_manager_location",
+    "private_run_with_data",
+    "test_config_files_directory"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "config_ini": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "is_in_ci": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "private_run_with_data": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "test_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy": {
+   "all": [
+    "AbstractAggregates",
+    "Simulation",
+    "SimulationBuilder",
+    "SecretViolationError",
+    "adaptative_calculate_variable",
+    "assert_variables_in_same_entity",
+    "compute_aggregate",
+    "compute_pivot_table",
+    "compute_quantiles",
+    "compute_winners_losers",
+    "create_data_frame_by_entity",
+    "diagnose_variable_mismatch",
+    "get_words",
+    "inflate",
+    "init_entity_data",
+    "init_simulation",
+    "init_variable_in_entity",
+    "new_from_tax_benefit_system",
+    "print_memory_usage",
+    "set_weight_variable_by_entity",
+    "summarize_variable"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractAggregates": {
+     "defined_in": "openfisca_survey_manager.policy.aggregates",
+     "kind": "class",
+     "qualname": "AbstractAggregates"
+    },
+    "SecretViolationError": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "class",
+     "qualname": "SecretViolationError"
+    },
+    "Simulation": {
+     "defined_in": "openfisca_core.simulations.simulation",
+     "kind": "class",
+     "qualname": "Simulation"
+    },
+    "SimulationBuilder": {
+     "defined_in": "openfisca_core.simulations.simulation_builder",
+     "kind": "class",
+     "qualname": "SimulationBuilder"
+    },
+    "adaptative_calculate_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "adaptative_calculate_variable"
+    },
+    "aggregates": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.aggregates"
+    },
+    "assert_variables_in_same_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "assert_variables_in_same_entity"
+    },
+    "compute_aggregate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_aggregate"
+    },
+    "compute_pivot_table": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_pivot_table"
+    },
+    "compute_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_quantiles"
+    },
+    "compute_winners_losers": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_winners_losers"
+    },
+    "create_data_frame_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "create_data_frame_by_entity"
+    },
+    "diagnose_variable_mismatch": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "diagnose_variable_mismatch"
+    },
+    "get_words": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "get_words"
+    },
+    "inflate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "inflate"
+    },
+    "init_entity_data": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_entity_data"
+    },
+    "init_simulation": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_simulation"
+    },
+    "init_variable_in_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_variable_in_entity"
+    },
+    "legislation_asof": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.legislation_asof"
+    },
+    "new_from_tax_benefit_system": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "new_from_tax_benefit_system"
+    },
+    "print_memory_usage": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "print_memory_usage"
+    },
+    "set_weight_variable_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "set_weight_variable_by_entity"
+    },
+    "simulation_builder": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.simulation_builder"
+    },
+    "simulations": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.simulations"
+    },
+    "statshelpers": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.statshelpers"
+    },
+    "summarize_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "summarize_variable"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.policy.aggregates": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractAggregates": {
+     "defined_in": "openfisca_survey_manager.policy.aggregates",
+     "kind": "class",
+     "qualname": "AbstractAggregates"
+    },
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "collections": {
+     "kind": "module",
+     "target": "collections"
+    },
+    "datetime": {
+     "defined_in": "datetime",
+     "kind": "class",
+     "qualname": "datetime"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.calibration": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Calibration": {
+     "defined_in": "openfisca_survey_manager.policy.calibration",
+     "kind": "class",
+     "qualname": "Calibration"
+    },
+    "Enum": {
+     "defined_in": "openfisca_core.indexed_enums.enum",
+     "kind": "class",
+     "qualname": "Enum"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "logical_not": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "logical_not"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "numpy": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.calmar": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "array": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "array"
+    },
+    "build_dummies_dict": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "build_dummies_dict"
+    },
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "check_calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "check_calmar"
+    },
+    "dot": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "dot"
+    },
+    "exp": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "exp"
+    },
+    "float64": {
+     "defined_in": "numpy",
+     "kind": "class",
+     "qualname": "float64"
+    },
+    "hyperbolic_sinus": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "hyperbolic_sinus"
+    },
+    "hyperbolic_sinus_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "hyperbolic_sinus_prime"
+    },
+    "linear": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "linear"
+    },
+    "linear_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "linear_prime"
+    },
+    "ln": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "log"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "logit": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "logit"
+    },
+    "logit_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "logit_prime"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "ones": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "ones"
+    },
+    "operator": {
+     "kind": "module",
+     "target": "operator"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "raking_ratio": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "raking_ratio"
+    },
+    "raking_ratio_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "raking_ratio_prime"
+    },
+    "sqrt": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "sqrt"
+    },
+    "unique": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "unique"
+    },
+    "zeros": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "zeros"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.coicop": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "CoicopLevel": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Literal"
+    },
+    "Literal": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Literal"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "build_coicop_level_nomenclature": {
+     "defined_in": "openfisca_survey_manager.policy.coicop",
+     "kind": "function",
+     "qualname": "build_coicop_level_nomenclature"
+    },
+    "build_raw_coicop_nomenclature": {
+     "defined_in": "openfisca_survey_manager.policy.coicop",
+     "kind": "function",
+     "qualname": "build_raw_coicop_nomenclature"
+    },
+    "divisions": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "legislation_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "sub_levels": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.legislation_asof": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "ParameterNode": {
+     "defined_in": "openfisca_core.parameters.parameter_node",
+     "kind": "class",
+     "qualname": "ParameterNode"
+    },
+    "Scale": {
+     "defined_in": "openfisca_core.parameters.parameter_scale",
+     "kind": "class",
+     "qualname": "ParameterScale"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "asof"
+    },
+    "do_nothing": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "do_nothing"
+    },
+    "inflate_parameter_leaf": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameter_leaf"
+    },
+    "inflate_parameters": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameters"
+    },
+    "leaf_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "leaf_asof"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "parameters_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "parameters_asof"
+    },
+    "periods": {
+     "kind": "module",
+     "target": "openfisca_core.periods"
+    },
+    "variables_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "variables_asof"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.matching": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "List": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "List"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "nnd_hotdeck": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck"
+    },
+    "nnd_hotdeck_using_feather": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck_using_feather"
+    },
+    "nnd_hotdeck_using_rpy2": {
+     "defined_in": "openfisca_survey_manager.policy.matching",
+     "kind": "function",
+     "qualname": "nnd_hotdeck_using_rpy2"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.scenarios": {
+   "all": [
+    "AbstractSurveyScenario",
+    "ReformScenario"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractSurveyScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.abstract_scenario",
+     "kind": "class",
+     "qualname": "AbstractSurveyScenario"
+    },
+    "ReformScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.reform_scenario",
+     "kind": "class",
+     "qualname": "ReformScenario"
+    },
+    "abstract_scenario": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.scenarios.abstract_scenario"
+    },
+    "reform_scenario": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.policy.scenarios.reform_scenario"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.policy.scenarios.abstract_scenario": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractSurveyScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.abstract_scenario",
+     "kind": "class",
+     "qualname": "AbstractSurveyScenario"
+    },
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Array": {
+     "defined_in": "numpy._typing._array_like",
+     "kind": "function",
+     "qualname": null
+    },
+    "Calibration": {
+     "defined_in": "openfisca_survey_manager.policy.calibration",
+     "kind": "class",
+     "qualname": "Calibration"
+    },
+    "MONTH": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Period": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "Period"
+    },
+    "Simulation": {
+     "defined_in": "openfisca_core.simulations.simulation",
+     "kind": "class",
+     "qualname": "Simulation"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "TaxBenefitSystem": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "TaxBenefitSystem"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "YEAR": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "dump_simulation": {
+     "defined_in": "openfisca_core.tools.simulation_dumper",
+     "kind": "function",
+     "qualname": "dump_simulation"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "periods": {
+     "kind": "module",
+     "target": "openfisca_core.periods"
+    },
+    "restore_simulation": {
+     "defined_in": "openfisca_core.tools.simulation_dumper",
+     "kind": "function",
+     "qualname": "restore_simulation"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.scenarios.reform_scenario": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractSurveyScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.abstract_scenario",
+     "kind": "class",
+     "qualname": "AbstractSurveyScenario"
+    },
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Array": {
+     "defined_in": "numpy._typing._array_like",
+     "kind": "function",
+     "qualname": null
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Period": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "Period"
+    },
+    "ReformScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.reform_scenario",
+     "kind": "class",
+     "qualname": "ReformScenario"
+    },
+    "Simulation": {
+     "defined_in": "openfisca_core.simulations.simulation",
+     "kind": "class",
+     "qualname": "Simulation"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.simulation_builder": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "MONTH": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "SimulationBuilder": {
+     "defined_in": "openfisca_core.simulations.simulation_builder",
+     "kind": "class",
+     "qualname": "SimulationBuilder"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "TaxBenefitSystem": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "TaxBenefitSystem"
+    },
+    "YEAR": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "diagnose_variable_mismatch": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "diagnose_variable_mismatch"
+    },
+    "filter_input_variables": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "filter_input_variables"
+    },
+    "init_all_entities": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "init_all_entities"
+    },
+    "init_entity_structure": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "init_entity_structure"
+    },
+    "init_simulation_with_data_frame": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "init_simulation_with_data_frame"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.simulations": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Array": {
+     "defined_in": "numpy._typing._array_like",
+     "kind": "function",
+     "qualname": null
+    },
+    "Callable": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Callable"
+    },
+    "ETERNITY": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Entity": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "CoreEntity"
+    },
+    "Enum": {
+     "defined_in": "openfisca_core.indexed_enums.enum",
+     "kind": "class",
+     "qualname": "Enum"
+    },
+    "EnumArray": {
+     "defined_in": "openfisca_core.indexed_enums.enum_array",
+     "kind": "class",
+     "qualname": "EnumArray"
+    },
+    "MONTH": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "MemoryConfig": {
+     "defined_in": "openfisca_core.experimental._memory_config",
+     "kind": "class",
+     "qualname": "MemoryConfig"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Period": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "Period"
+    },
+    "SecretViolationError": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "class",
+     "qualname": "SecretViolationError"
+    },
+    "Simulation": {
+     "defined_in": "openfisca_core.simulations.simulation",
+     "kind": "class",
+     "qualname": "Simulation"
+    },
+    "SimulationBuilder": {
+     "defined_in": "openfisca_core.simulations.simulation_builder",
+     "kind": "class",
+     "qualname": "SimulationBuilder"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "TaxBenefitSystem": {
+     "defined_in": "openfisca_core.types",
+     "kind": "class",
+     "qualname": "TaxBenefitSystem"
+    },
+    "Union": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Union"
+    },
+    "YEAR": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "adaptative_calculate_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "adaptative_calculate_variable"
+    },
+    "assert_variables_in_same_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "assert_variables_in_same_entity"
+    },
+    "compute_aggregate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_aggregate"
+    },
+    "compute_pivot_table": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_pivot_table"
+    },
+    "compute_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_quantiles"
+    },
+    "compute_winners_losers": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_winners_losers"
+    },
+    "create_data_frame_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "create_data_frame_by_entity"
+    },
+    "diagnose_variable_mismatch": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "diagnose_variable_mismatch"
+    },
+    "do_nothing": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "do_nothing"
+    },
+    "get_words": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "get_words"
+    },
+    "humanize": {
+     "kind": "module",
+     "target": "humanize"
+    },
+    "inflate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "inflate"
+    },
+    "init_entity_data": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_entity_data"
+    },
+    "init_simulation": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_simulation"
+    },
+    "init_variable_in_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_variable_in_entity"
+    },
+    "load_table": {
+     "defined_in": "openfisca_survey_manager.utils",
+     "kind": "function",
+     "qualname": "load_table"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "mark_weighted_percentiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "mark_weighted_percentiles"
+    },
+    "new_from_tax_benefit_system": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "new_from_tax_benefit_system"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "or_": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "logical_or"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "periods": {
+     "kind": "module",
+     "target": "openfisca_core.periods"
+    },
+    "print_memory_usage": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "print_memory_usage"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    },
+    "set_weight_variable_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "set_weight_variable_by_entity"
+    },
+    "summarize_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "summarize_variable"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.statshelpers": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "and_": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "logical_and"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "argsort": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "argsort"
+    },
+    "asarray": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "asarray"
+    },
+    "bottom_share": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "bottom_share"
+    },
+    "cumsum": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "cumsum"
+    },
+    "gini": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "gini"
+    },
+    "kakwani": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "kakwani"
+    },
+    "linspace": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "linspace"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "lorenz": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "lorenz"
+    },
+    "mark_weighted_percentiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "mark_weighted_percentiles"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "ones": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "ones"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "pseudo_lorenz": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "pseudo_lorenz"
+    },
+    "repeat": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "repeat"
+    },
+    "top_share": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "top_share"
+    },
+    "wc": {
+     "kind": "module",
+     "target": "weightedcalcs"
+    },
+    "weighted_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weighted_quantiles"
+    },
+    "weightedcalcs_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weightedcalcs_quantiles"
+    },
+    "zeros": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "zeros"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.policy.variables": {
+   "all": null,
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "ADD": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Callable": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Callable"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Variable": {
+     "defined_in": "openfisca_core.variables.variable",
+     "kind": "class",
+     "qualname": "Variable"
+    },
+    "YEAR": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "arange": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "arange"
+    },
+    "create_quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "create_quantile"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "mark_weighted_percentiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "mark_weighted_percentiles"
+    },
+    "old_quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "old_quantile"
+    },
+    "quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "quantile"
+    },
+    "weightedcalcs_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weightedcalcs_quantiles"
+    },
+    "where": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "where"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.processing": {
+   "all": [
+    "Calibration",
+    "calmar",
+    "check_calmar",
+    "clean_data_frame",
+    "harmonize_data_frame_columns"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "clean_data_frame": {
+     "defined_in": "openfisca_survey_manager.processing.cleaning",
+     "kind": "function",
+     "qualname": "clean_data_frame"
+    },
+    "cleaning": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.processing.cleaning"
+    },
+    "harmonization": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.processing.harmonization"
+    },
+    "harmonize_data_frame_columns": {
+     "defined_in": "openfisca_survey_manager.processing.harmonization",
+     "kind": "function",
+     "qualname": "harmonize_data_frame_columns"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.processing.cleaning": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "clean_data_frame": {
+     "defined_in": "openfisca_survey_manager.processing.cleaning",
+     "kind": "function",
+     "qualname": "clean_data_frame"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.processing.harmonization": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "IDENT_COLUMN_PATTERN": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "harmonize_data_frame_columns": {
+     "defined_in": "openfisca_survey_manager.processing.harmonization",
+     "kind": "function",
+     "qualname": "harmonize_data_frame_columns"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.processing.weights": {
+   "all": [
+    "Calibration",
+    "calmar",
+    "check_calmar"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Calibration": {
+     "defined_in": "openfisca_survey_manager.policy.calibration",
+     "kind": "class",
+     "qualname": "Calibration"
+    },
+    "calibration": {
+     "kind": "module",
+     "target": "openfisca_survey_manager.processing.weights.calibration"
+    },
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "check_calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "check_calmar"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.processing.weights.calibration": {
+   "all": [
+    "Any",
+    "Calibration",
+    "Enum",
+    "Optional",
+    "annotations",
+    "calmar",
+    "log",
+    "logging",
+    "logical_not",
+    "np",
+    "numpy",
+    "pd",
+    "re"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Calibration": {
+     "defined_in": "openfisca_survey_manager.policy.calibration",
+     "kind": "class",
+     "qualname": "Calibration"
+    },
+    "Enum": {
+     "defined_in": "openfisca_core.indexed_enums.enum",
+     "kind": "class",
+     "qualname": "Enum"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "logical_not": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "logical_not"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "numpy": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.processing.weights.calmar": {
+   "all": [
+    "Any",
+    "Optional",
+    "SurveyManagerError",
+    "annotations",
+    "array",
+    "build_dummies_dict",
+    "calmar",
+    "check_calmar",
+    "dot",
+    "exp",
+    "float64",
+    "hyperbolic_sinus",
+    "hyperbolic_sinus_prime",
+    "linear",
+    "linear_prime",
+    "ln",
+    "log",
+    "logging",
+    "logit",
+    "logit_prime",
+    "np",
+    "ones",
+    "operator",
+    "pd",
+    "raking_ratio",
+    "raking_ratio_prime",
+    "sqrt",
+    "unique",
+    "zeros"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "SurveyManagerError": {
+     "defined_in": "openfisca_survey_manager.exceptions",
+     "kind": "class",
+     "qualname": "SurveyManagerError"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "array": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "array"
+    },
+    "build_dummies_dict": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "build_dummies_dict"
+    },
+    "calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "calmar"
+    },
+    "check_calmar": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "check_calmar"
+    },
+    "dot": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "dot"
+    },
+    "exp": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "exp"
+    },
+    "float64": {
+     "defined_in": "numpy",
+     "kind": "class",
+     "qualname": "float64"
+    },
+    "hyperbolic_sinus": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "hyperbolic_sinus"
+    },
+    "hyperbolic_sinus_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "hyperbolic_sinus_prime"
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "linear": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "linear"
+    },
+    "linear_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "linear_prime"
+    },
+    "ln": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "log"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "logit": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "logit"
+    },
+    "logit_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "logit_prime"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "ones": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "ones"
+    },
+    "operator": {
+     "kind": "module",
+     "target": "operator"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "raking_ratio": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "raking_ratio"
+    },
+    "raking_ratio_prime": {
+     "defined_in": "openfisca_survey_manager.policy.calmar",
+     "kind": "function",
+     "qualname": "raking_ratio_prime"
+    },
+    "sqrt": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "sqrt"
+    },
+    "unique": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "unique"
+    },
+    "zeros": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "zeros"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.read_dbf": {
+   "all": [
+    "read_dbf"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "read_dbf": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_dbf"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.read_sas": {
+   "all": [
+    "read_sas"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "read_sas": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_sas"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.read_spss": {
+   "all": [
+    "read_spss"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "read_spss": {
+     "defined_in": "openfisca_survey_manager.io.readers",
+     "kind": "function",
+     "qualname": "read_spss"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.scenarios": {
+   "all": [
+    "AbstractSurveyScenario",
+    "ReformScenario"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractSurveyScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.abstract_scenario",
+     "kind": "class",
+     "qualname": "AbstractSurveyScenario"
+    },
+    "ReformScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.reform_scenario",
+     "kind": "class",
+     "qualname": "ReformScenario"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": true
+  },
+  "openfisca_survey_manager.scenarios.abstract_scenario": {
+   "all": [
+    "AbstractSurveyScenario"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "AbstractSurveyScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.abstract_scenario",
+     "kind": "class",
+     "qualname": "AbstractSurveyScenario"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.scenarios.reform_scenario": {
+   "all": [
+    "ReformScenario"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "ReformScenario": {
+     "defined_in": "openfisca_survey_manager.policy.scenarios.reform_scenario",
+     "kind": "class",
+     "qualname": "ReformScenario"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.scripts": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {},
+   "package": true
+  },
+  "openfisca_survey_manager.scripts.build_collection": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "add_survey_to_collection": {
+     "defined_in": "openfisca_survey_manager.scripts.build_collection",
+     "kind": "function",
+     "qualname": "add_survey_to_collection"
+    },
+    "app_name": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "argparse": {
+     "kind": "module",
+     "target": "argparse"
+    },
+    "build_survey_collection": {
+     "defined_in": "openfisca_survey_manager.scripts.build_collection",
+     "kind": "function",
+     "qualname": "build_survey_collection"
+    },
+    "check_template_config_files": {
+     "defined_in": "openfisca_survey_manager.scripts.build_collection",
+     "kind": "function",
+     "qualname": "check_template_config_files"
+    },
+    "configparser": {
+     "kind": "module",
+     "target": "configparser"
+    },
+    "create_data_file_by_format": {
+     "defined_in": "openfisca_survey_manager.scripts.build_collection",
+     "kind": "function",
+     "qualname": "create_data_file_by_format"
+    },
+    "datetime": {
+     "kind": "module",
+     "target": "datetime"
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "main": {
+     "defined_in": "openfisca_survey_manager.scripts.build_collection",
+     "kind": "function",
+     "qualname": "main"
+    },
+    "openfisca_survey_manager_location": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "pdb": {
+     "kind": "module",
+     "target": "pdb"
+    },
+    "re": {
+     "kind": "module",
+     "target": "re"
+    },
+    "shutil": {
+     "kind": "module",
+     "target": "shutil"
+    },
+    "sys": {
+     "kind": "module",
+     "target": "sys"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.simulation_builder": {
+   "all": [
+    "SimulationBuilder",
+    "diagnose_variable_mismatch"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "SimulationBuilder": {
+     "defined_in": "openfisca_core.simulations.simulation_builder",
+     "kind": "class",
+     "qualname": "SimulationBuilder"
+    },
+    "diagnose_variable_mismatch": {
+     "defined_in": "openfisca_survey_manager.policy.simulation_builder",
+     "kind": "function",
+     "qualname": "diagnose_variable_mismatch"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.simulations": {
+   "all": [
+    "SecretViolationError",
+    "Simulation",
+    "adaptative_calculate_variable",
+    "assert_variables_in_same_entity",
+    "compute_aggregate",
+    "compute_pivot_table",
+    "compute_quantiles",
+    "compute_winners_losers",
+    "create_data_frame_by_entity",
+    "get_words",
+    "inflate",
+    "init_entity_data",
+    "init_simulation",
+    "init_variable_in_entity",
+    "new_from_tax_benefit_system",
+    "print_memory_usage",
+    "set_weight_variable_by_entity",
+    "summarize_variable"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "SecretViolationError": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "class",
+     "qualname": "SecretViolationError"
+    },
+    "Simulation": {
+     "defined_in": "openfisca_core.simulations.simulation",
+     "kind": "class",
+     "qualname": "Simulation"
+    },
+    "adaptative_calculate_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "adaptative_calculate_variable"
+    },
+    "assert_variables_in_same_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "assert_variables_in_same_entity"
+    },
+    "compute_aggregate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_aggregate"
+    },
+    "compute_pivot_table": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_pivot_table"
+    },
+    "compute_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_quantiles"
+    },
+    "compute_winners_losers": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "compute_winners_losers"
+    },
+    "create_data_frame_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "create_data_frame_by_entity"
+    },
+    "get_words": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "get_words"
+    },
+    "inflate": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "inflate"
+    },
+    "init_entity_data": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_entity_data"
+    },
+    "init_simulation": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_simulation"
+    },
+    "init_variable_in_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "init_variable_in_entity"
+    },
+    "new_from_tax_benefit_system": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "new_from_tax_benefit_system"
+    },
+    "print_memory_usage": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "print_memory_usage"
+    },
+    "set_weight_variable_by_entity": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "set_weight_variable_by_entity"
+    },
+    "summarize_variable": {
+     "defined_in": "openfisca_survey_manager.policy.simulations",
+     "kind": "function",
+     "qualname": "summarize_variable"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.statshelpers": {
+   "all": [
+    "Optional",
+    "and_",
+    "annotations",
+    "argsort",
+    "asarray",
+    "bottom_share",
+    "cumsum",
+    "gini",
+    "kakwani",
+    "linspace",
+    "log",
+    "logging",
+    "lorenz",
+    "mark_weighted_percentiles",
+    "np",
+    "ones",
+    "pd",
+    "pseudo_lorenz",
+    "repeat",
+    "top_share",
+    "wc",
+    "weighted_quantiles",
+    "weightedcalcs_quantiles",
+    "zeros"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "and_": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "logical_and"
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "argsort": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "argsort"
+    },
+    "asarray": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "asarray"
+    },
+    "bottom_share": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "bottom_share"
+    },
+    "cumsum": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "cumsum"
+    },
+    "gini": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "gini"
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "kakwani": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "kakwani"
+    },
+    "linspace": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "linspace"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "lorenz": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "lorenz"
+    },
+    "mark_weighted_percentiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "mark_weighted_percentiles"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "ones": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "ones"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "pseudo_lorenz": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "pseudo_lorenz"
+    },
+    "repeat": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "repeat"
+    },
+    "top_share": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "top_share"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    },
+    "wc": {
+     "kind": "module",
+     "target": "weightedcalcs"
+    },
+    "weighted_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weighted_quantiles"
+    },
+    "weightedcalcs_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weightedcalcs_quantiles"
+    },
+    "zeros": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "zeros"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.survey_collections": {
+   "all": [
+    "SurveyCollection"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.surveys": {
+   "all": [
+    "NoMoreDataError",
+    "Survey"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "NoMoreDataError": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "NoMoreDataError"
+    },
+    "Survey": {
+     "defined_in": "openfisca_survey_manager.core.survey",
+     "kind": "class",
+     "qualname": "Survey"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.tables": {
+   "all": [
+    "Table"
+   ],
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "Table": {
+     "defined_in": "openfisca_survey_manager.core.table",
+     "kind": "class",
+     "qualname": "Table"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.temporary": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "ConfigParser": {
+     "defined_in": "configparser",
+     "kind": "class",
+     "qualname": "ConfigParser"
+    },
+    "HDFStore": {
+     "defined_in": "pandas.io.pytables",
+     "kind": "class",
+     "qualname": "HDFStore"
+    },
+    "Path": {
+     "defined_in": "pathlib._local",
+     "kind": "class",
+     "qualname": "Path"
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "gc": {
+     "kind": "module",
+     "target": "gc"
+    },
+    "get_store": {
+     "defined_in": "openfisca_survey_manager.temporary",
+     "kind": "function",
+     "qualname": "get_store"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "save_hdf_r_readable": {
+     "defined_in": "openfisca_survey_manager.temporary",
+     "kind": "function",
+     "qualname": "save_hdf_r_readable"
+    },
+    "temporary_store_by_file_path": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "temporary_store_decorator": {
+     "defined_in": "openfisca_survey_manager.temporary",
+     "kind": "function",
+     "qualname": "temporary_store_decorator"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.tests.input_dataframe_generator": {
+   "all": null,
+   "deprecated_in_6_7_1": false,
+   "names": {
+    "build_input_dataframe_from_test_case": {
+     "defined_in": "openfisca_survey_manager.tests.input_dataframe_generator",
+     "kind": "function",
+     "qualname": "build_input_dataframe_from_test_case"
+    },
+    "default_config_files_directory": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "make_input_dataframe_by_entity": {
+     "defined_in": "openfisca_survey_manager.tests.input_dataframe_generator",
+     "kind": "function",
+     "qualname": "make_input_dataframe_by_entity"
+    },
+    "np": {
+     "kind": "module",
+     "target": "numpy"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "periods": {
+     "kind": "module",
+     "target": "openfisca_core.periods"
+    },
+    "random": {
+     "kind": "module",
+     "target": "random"
+    },
+    "random_data_generator": {
+     "defined_in": "openfisca_survey_manager.tests.input_dataframe_generator",
+     "kind": "function",
+     "qualname": "random_data_generator"
+    },
+    "randomly_init_variable": {
+     "defined_in": "openfisca_survey_manager.tests.input_dataframe_generator",
+     "kind": "function",
+     "qualname": "randomly_init_variable"
+    },
+    "set_table_in_survey": {
+     "defined_in": "openfisca_survey_manager.core.input_data",
+     "kind": "function",
+     "qualname": "set_table_in_survey"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.utils": {
+   "all": [
+    "asof",
+    "do_nothing",
+    "inflate_parameter_leaf",
+    "inflate_parameters",
+    "load_table",
+    "parameters_asof",
+    "variables_asof"
+   ],
+   "deprecated_in_6_7_1": false,
+   "first_import_error_in_6_7_1": "ImportError: cannot import name 'do_nothing' from partially initialized module 'openfisca_survey_manager.utils' (most likely due to a circular import)",
+   "names": {
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "SurveyCollection": {
+     "defined_in": "openfisca_survey_manager.core.dataset",
+     "kind": "class",
+     "qualname": "SurveyCollection"
+    },
+    "asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "asof"
+    },
+    "do_nothing": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "do_nothing"
+    },
+    "inflate_parameter_leaf": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameter_leaf"
+    },
+    "inflate_parameters": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "inflate_parameters"
+    },
+    "load_table": {
+     "defined_in": "openfisca_survey_manager.utils",
+     "kind": "function",
+     "qualname": "load_table"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "parameters_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "parameters_asof"
+    },
+    "pd": {
+     "kind": "module",
+     "target": "pandas"
+    },
+    "variables_asof": {
+     "defined_in": "openfisca_survey_manager.policy.legislation_asof",
+     "kind": "function",
+     "qualname": "variables_asof"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    }
+   },
+   "package": false
+  },
+  "openfisca_survey_manager.variables": {
+   "all": [
+    "ADD",
+    "Any",
+    "Callable",
+    "Optional",
+    "Variable",
+    "YEAR",
+    "annotations",
+    "arange",
+    "create_quantile",
+    "log",
+    "logging",
+    "mark_weighted_percentiles",
+    "old_quantile",
+    "quantile",
+    "weightedcalcs_quantiles",
+    "where"
+   ],
+   "deprecated_in_6_7_1": true,
+   "names": {
+    "ADD": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "Any": {
+     "defined_in": "typing",
+     "kind": "class",
+     "qualname": "Any"
+    },
+    "Callable": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Callable"
+    },
+    "Optional": {
+     "defined_in": "typing",
+     "kind": "function",
+     "qualname": "Optional"
+    },
+    "Variable": {
+     "defined_in": "openfisca_core.variables.variable",
+     "kind": "class",
+     "qualname": "Variable"
+    },
+    "YEAR": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "annotations": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "arange": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "arange"
+    },
+    "create_quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "create_quantile"
+    },
+    "import_module": {
+     "defined_in": "importlib",
+     "kind": "function",
+     "qualname": "import_module"
+    },
+    "log": {
+     "defined_in": null,
+     "kind": "value",
+     "qualname": null
+    },
+    "logging": {
+     "kind": "module",
+     "target": "logging"
+    },
+    "mark_weighted_percentiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "mark_weighted_percentiles"
+    },
+    "old_quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "old_quantile"
+    },
+    "quantile": {
+     "defined_in": "openfisca_survey_manager.policy.variables",
+     "kind": "function",
+     "qualname": "quantile"
+    },
+    "warnings": {
+     "kind": "module",
+     "target": "warnings"
+    },
+    "weightedcalcs_quantiles": {
+     "defined_in": "openfisca_survey_manager.policy.statshelpers",
+     "kind": "function",
+     "qualname": "weightedcalcs_quantiles"
+    },
+    "where": {
+     "defined_in": "numpy",
+     "kind": "function",
+     "qualname": "where"
+    }
+   },
+   "package": false
+  }
+ },
+ "source": "OpenFisca-Survey-Manager 6.7.1 (origin/master ee9be11)"
+}

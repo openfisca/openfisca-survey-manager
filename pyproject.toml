@@ -1,7 +1,7 @@
 [project]
 name = "OpenFisca-Survey-Manager"
-version = "6.7.1"
-description = "A tool for managing survey/administrative data and import them in OpenFisca"
+version = "7.0.0"
+description = "Compatibility package: re-exports OpenFisca-Data-Manager and OpenFisca-Policy under the OpenFisca-Survey-Manager 6.x import paths"
 readme = "README.md"
 keywords = ["microsimulation", "tax", "benefit", "rac", "rules-as-code", "survey", "data"]
 authors = [
@@ -19,21 +19,13 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Information Analysis",
 ]
 requires-python = ">= 3.9"
+# 7.0 is a compatibility release: the code lives in OpenFisca-Data-Manager and OpenFisca-Policy.
 dependencies = [
-    'chardet >=5.1.0, < 6.0',
-    'configparser >=5.3.0, < 8.0',
-    'humanize >=4.6.0, < 5.0',
-    'numpy >=1.24.2, <2.0; python_version < "3.11"',
-    'numpy >=1.26.0, <=3.0; python_version <= "3.12"',
-    'numpy >=2.1.0, <=3.0; python_version >= "3.13"',
+    'OpenFisca-Data-Manager >=7.0.0, <8.0.0',
+    'OpenFisca-Policy >=7.0.0, <8.0.0',
+    # Runtime dependencies of 6.7.1 that downstream code may rely on transitively.
     'openfisca-core >=44.6.0, < 47.0.0',
-    'pandas >=2.0.3, < 3.0',
-    'pyarrow >=13.0.0, < 26.0.0',
-    'pyxdg >=0.28, < 0.29',
-    'PyYAML >=6.0, < 7.0',
-    'tables >=3.8.0, < 4.0',
     'tabulate >=0.9.0, < 0.10.0',
-    'weightedcalcs >=0.1.2, < 0.2.0',
 ]
 
 [project.urls]
@@ -46,83 +38,43 @@ Changelog = "https://github.com/openfisca/openfisca-survey-manager/blob/main/CHA
 requires = ["setuptools", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
 
-[project.scripts]
-# Command-line scripts
-build-collection = "openfisca_survey_manager.scripts.build_collection:main"
+# The `build-collection` console script of 6.7.1 is now installed by OpenFisca-Data-Manager
+# (same name, `openfisca_data_manager.scripts.build_collection:main`); it is not redeclared here to
+# avoid two distributions owning the same script file.
 
 [project.optional-dependencies]
-matching = [
-    # 'feather',
-    'rpy2 >=3.5.10, < 4.0'
-    ]
-dev = [
-    'coveralls >=3.3.1, < 5.0',
-    'openfisca-country-template >=7.1.5, <8.0.0',
-    'pyreadstat >=1.2.1, < 1.3',
-    'pytest', # Let OpenFisca-Core decide pytest version
-    'pytest-cov',
-    'scipy >=1.10.1, < 2.0',
-    'pytest-order',
-    'ruff',
-    'isort',
-    'pre-commit',
-    'ipdb',
-    'pdbpp'
-]
+# Extras of 6.7.1, mapped to the extras of the new packages.
+matching = ['OpenFisca-Policy[matching] >=7.0.0, <8.0.0']
+sas = ['OpenFisca-Data-Manager[sas] >=7.0.0, <8.0.0']
 casd = [
     'pytest',
     'scipy >=1.10.1, < 2.0',
     'ruff',
-    'isort'
+    'isort',
 ]
-sas = [
-    'pyreadstat >=1.2.1, < 1.3',
-    'sas7bdat >=2.2.3, < 3.0'
+dev = [
+    'openfisca-country-template >=7.1.5, <8.0.0',
+    'pytest',
+    'ruff',
 ]
+
+[tool.uv.sources]
+# Until both packages are on PyPI (used by uv only, not in the published metadata).
+# Local development against sibling checkouts: uv pip install --no-sources -e ../openfisca-data-manager -e ../openfisca-policy
+openfisca-data-manager = { git = "https://github.com/openfisca/openfisca-data-manager.git", branch = "main" }
+openfisca-policy = { git = "https://github.com/openfisca/openfisca-policy.git", branch = "main" }
 
 [tool.ruff]
 line-length = 119
-extend-exclude = ["openfisca_survey_manager/tests/data_files/*", "openfisca_survey_manager/tests/storage/*"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I001", "B", "A", "C4", "T20", "SIM", "PTH", "N"]
-ignore = [
-    "N801", # Class name should use CapWords convention (ignored for Variable children)
-    "N805", # First argument of a method should be named `self` (ignored for Variable children)
-]
-
-[tool.isort]
-profile = "black"
-line_length = 119
-
-[tool.pylint.message_control]
-disable             = ["all"]
-enable              = ["C0115", "C0116", "R0401"]
-score               = ["no"]
 
 [tool.pytest.ini_options]
-addopts      = "--doctest-modules --disable-pytest-warnings --showlocals"
-testpaths    = "openfisca_survey_manager"
-doctest_optionflags = "ELLIPSIS IGNORE_EXCEPTION_DETAIL NUMBER NORMALIZE_WHITESPACE"
-python_files = ["**/*.py"]
-
-
-[tool.coverage.paths]
-source = [
-    ".",
-    "*/site-packages"
-]
-
-[tool.coverage.run]
-branch = true
-source = ["openfisca_survey_manager"]
-
-[tool.coverage.report]
-fail_under = 70
-show_missing = true
-skip_covered = true
-skip_empty = true
-
+testpaths = ["tests"]
 
 [tool.setuptools.packages.find]
 include = ["openfisca_survey_manager*"]
+
+[tool.setuptools.package-data]
+openfisca_survey_manager = ["config_files_templates/*.ini"]

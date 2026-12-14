@@ -1,6 +1,5 @@
-# Survey, Table, SurveyCollection. Legacy modules re-export for compatibility.
-from openfisca_survey_manager.core.dataset import SurveyCollection
-from openfisca_survey_manager.core.survey import NoMoreDataError, Survey
-from openfisca_survey_manager.core.table import Table
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-__all__ = ["NoMoreDataError", "Survey", "SurveyCollection", "Table"]
+from openfisca_survey_manager._compat import install
+
+install(__name__)

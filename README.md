@@ -8,6 +8,40 @@
 [![Python](https://img.shields.io/pypi/pyversions/openfisca-survey-manager.svg)](https://pypi.python.org/pypi/openfisca-survey-manager)
 [![PyPi](https://img.shields.io/pypi/v/openfisca-survey-manager.svg?style=flat)](https://pypi.python.org/pypi/openfisca-survey-manager)
 
+## Version 7.0: compatibility release
+
+OpenFisca-Survey-Manager 7.0 contains no code any more. It was split into:
+
+| Former module(s) | New home |
+| --- | --- |
+| `core.*`, `surveys`, `survey_collections`, `tables`, `io.*`, `read_sas`/`read_spss`/`read_dbf`, `configuration.*`, `config`, `paths`, `processing.cleaning`, `processing.harmonization`, `scripts.*`, `temporary`, `exceptions`, `utils.load_table` | [OpenFisca-Data-Manager](https://github.com/openfisca/openfisca-data-manager) (`openfisca_data_manager`; `configuration` became `config`) |
+| `policy.*`, `aggregates`, `calibration`, `calmar`, `coicop`, `matching`, `scenarios.*`, `simulation_builder`, `simulations`, `statshelpers`, `variables`, `common`, `utils` (legislation helpers), `processing.weights.*` | [OpenFisca-Policy](https://github.com/openfisca/openfisca-policy) (`openfisca_policy`; `policy.X` became `openfisca_policy.X`) |
+
+Installing `OpenFisca-Survey-Manager >= 7` installs both packages, and all 6.7.1 imports keep working: each old name is
+the very object of the new package, and each old path emits a `DeprecationWarning` with the exact replacement, e.g.
+
+```
+DeprecationWarning: openfisca_survey_manager.surveys is deprecated; use `from openfisca_data_manager.core.survey import NoMoreDataError, Survey`. See https://github.com/openfisca/openfisca-policy/blob/main/docs/migrate-from-survey-manager.md
+```
+
+Migrate with the `migrate-imports` command of OpenFisca-Policy, then depend on `OpenFisca-Data-Manager` and/or
+`OpenFisca-Policy` directly. Read the [migration guide](https://github.com/openfisca/openfisca-policy/blob/main/docs/migrate-from-survey-manager.md).
+
+Known differences with 6.7.1:
+
+- Log records come from the `openfisca_data_manager.*` and `openfisca_policy.*` loggers, not `openfisca_survey_manager.*`.
+- `test_config_files_directory` (and therefore `default_config_files_directory` under pytest or on CI) is the generated
+  temporary directory of OpenFisca-Data-Manager; the 6.7.1 test data files (`tests/data_files`) are not shipped.
+- The `openfisca_survey_manager.tests` package (random input data generators, test scenarios) is not shipped;
+  `set_table_in_survey` lives in `openfisca_data_manager.core.input_data`.
+- `openfisca_survey_manager_location` still points to the directory containing `openfisca_survey_manager`, but the
+  COICOP assets now live in `openfisca_policy/assets`.
+- `from openfisca_survey_manager.paths import default_config_files_directory` copies the value, as in 6.7.1; to change
+  the configuration directory at runtime set it on the module (`openfisca_survey_manager.paths.default_config_files_directory = ...`
+  is forwarded to `openfisca_data_manager.config.paths`).
+
+The documentation below describes the 6.x usage, which is now the usage of OpenFisca-Data-Manager.
+
 ## [EN] Introduction
 
 [OpenFisca](https://openfisca.org) is a versatile microsimulation free software. You can check the [online documentation](https://openfisca.org/doc/) for more details.

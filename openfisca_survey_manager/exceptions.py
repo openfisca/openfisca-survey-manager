@@ -1,27 +1,5 @@
-"""Centralized exceptions for OpenFisca Survey Manager.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Use these instead of generic ValueError/TypeError where the error is
-specific to survey loading, configuration, or processing.
-"""
+from openfisca_survey_manager._compat import install
 
-
-class SurveyManagerError(Exception):
-    """Base exception for survey manager operations.
-
-    Use for configuration errors, I/O failures, invalid data, or
-    orchestration errors. Prefer specific subclasses when relevant.
-    """
-
-    pass
-
-
-class SurveyConfigError(SurveyManagerError):
-    """Raised when configuration is invalid or missing."""
-
-    pass
-
-
-class SurveyIOError(SurveyManagerError):
-    """Raised when reading or writing survey data fails."""
-
-    pass
+install(__name__)

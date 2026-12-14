@@ -1,17 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.policy.calmar import ...
-"""
+from openfisca_survey_manager._compat import install
 
-import warnings
-
-from openfisca_survey_manager.policy.calmar import calmar, check_calmar
-
-warnings.warn(
-    "openfisca_survey_manager.calmar is deprecated and will be removed in a future version. "
-    "Prefer: from openfisca_survey_manager.policy.calmar import ...",
-    DeprecationWarning,
-    stacklevel=2,
-)
-
-__all__ = ["calmar", "check_calmar"]
+install(__name__)

@@ -1,4 +1,5 @@
-# Target: readers (read_sas, read_spss, read_dbf, tables read_source), writers, HDF/parquet.
-from openfisca_survey_manager.io.readers import read_dbf, read_sas, read_spss
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-__all__ = ["read_sas", "read_spss", "read_dbf"]
+from openfisca_survey_manager._compat import install
+
+install(__name__)

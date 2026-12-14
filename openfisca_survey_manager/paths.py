@@ -1,22 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.configuration.paths import ...
-"""
+from openfisca_survey_manager._compat import install
 
-from openfisca_survey_manager.configuration.paths import (
-    config_ini,
-    default_config_files_directory,
-    is_in_ci,
-    openfisca_survey_manager_location,
-    private_run_with_data,
-    test_config_files_directory,
-)
-
-__all__ = [
-    "config_ini",
-    "default_config_files_directory",
-    "is_in_ci",
-    "openfisca_survey_manager_location",
-    "private_run_with_data",
-    "test_config_files_directory",
-]
+install(__name__)

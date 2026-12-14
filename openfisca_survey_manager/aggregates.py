@@ -1,21 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.policy import ...
-or from openfisca_survey_manager.policy.aggregates import ...
-"""
+from openfisca_survey_manager._compat import install
 
-import warnings
-
-from openfisca_survey_manager.policy.aggregates import AbstractAggregates
-
-warnings.warn(
-    "openfisca_survey_manager.aggregates is deprecated and will be removed in a future version. "
-    "Prefer: from openfisca_survey_manager.policy import ... "
-    "or from openfisca_survey_manager.policy.aggregates import ...",
-    DeprecationWarning,
-    stacklevel=2,
-)
-
-__all__ = [
-    "AbstractAggregates",
-]
+install(__name__)

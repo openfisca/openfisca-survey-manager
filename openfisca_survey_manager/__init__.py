@@ -1,13 +1,5 @@
-"""OpenFisca Survey Manager: survey/administrative data for OpenFisca."""
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-from openfisca_survey_manager.exceptions import (
-    SurveyConfigError,
-    SurveyIOError,
-    SurveyManagerError,
-)
+from openfisca_survey_manager._compat import install
 
-__all__ = [
-    "SurveyConfigError",
-    "SurveyIOError",
-    "SurveyManagerError",
-]
+install(__name__)

@@ -1,20 +1,5 @@
-# Target: shared helpers to avoid circular imports (from utils.py, paths, etc.).
-# Final name will be utils/ once utils.py is migrated.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-from openfisca_survey_manager.policy.legislation_asof import (
-    asof,
-    do_nothing,
-    inflate_parameter_leaf,
-    inflate_parameters,
-    parameters_asof,
-    variables_asof,
-)
+from openfisca_survey_manager._compat import install
 
-__all__ = [
-    "asof",
-    "do_nothing",
-    "inflate_parameter_leaf",
-    "inflate_parameters",
-    "parameters_asof",
-    "variables_asof",
-]
+install(__name__)
