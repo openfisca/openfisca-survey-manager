@@ -1,5 +1,5 @@
-"""Re-export for backward compatibility. Prefer: from openfisca_survey_manager.io.readers import read_dbf."""
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-from openfisca_survey_manager.io.readers import read_dbf
+from openfisca_survey_manager._compat import install
 
-__all__ = ["read_dbf"]
+install(__name__)

@@ -1,10 +1,5 @@
-"""Weight processing API (calibration and CALMAR)."""
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-from openfisca_survey_manager.processing.weights.calibration import Calibration
-from openfisca_survey_manager.processing.weights.calmar import calmar, check_calmar
+from openfisca_survey_manager._compat import install
 
-__all__ = [
-    "Calibration",
-    "calmar",
-    "check_calmar",
-]
+install(__name__)

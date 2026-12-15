@@ -1,5 +1,17 @@
 # Changelog
 
+# 7.0.0
+
+* Major change (compatibility release, no code)
+  - OpenFisca-Survey-Manager is split into [OpenFisca-Data-Manager](https://github.com/openfisca/openfisca-data-manager) (`openfisca_data_manager`: configuration, `core`, `io`, `processing`, `scripts`, `temporary`, exceptions) and [OpenFisca-Policy](https://github.com/openfisca/openfisca-policy) (`openfisca_policy`: aggregates, calibration, CALMAR, COICOP, legislation as-of helpers, matching, scenarios, simulation builder, simulations, statistics helpers, variables).
+  - 7.0.0 depends on both packages and keeps **every import path of 6.7.1** (61 modules, 657 public names; frozen in `tests/data/surface_6_7_1.json`), canonical (`core.*`, `io.*`, `configuration.*`, `processing.*`, `common`, `policy.*`) and legacy (`surveys`, `survey_collections`, `tables`, `paths`, `config`, `read_sas`, `calibration`, `calmar`, `utils`, `statshelpers`, `scenarios.*`, …). Each old name *is* the new object (`isinstance`, identity and pickling keep working); attribute writes through an old module (`monkeypatch.setattr`, `mock.patch`) are applied to the new module.
+  - Every old path emits a `DeprecationWarning` naming the exact replacement import (leaf modules when imported, packages when one of their names is read). Use `migrate-imports` (OpenFisca-Policy) to rewrite imports. Guide: https://github.com/openfisca/openfisca-policy/blob/main/docs/migrate-from-survey-manager.md
+  - `openfisca_survey_manager.input_dataframe_generator.set_table_in_survey` (path of 5.x, removed in 6.3) is available again, forwarding to `openfisca_data_manager.core.input_data`.
+  - `openfisca_survey_manager.utils` can now be imported first (6.7.1 raised a circular `ImportError`).
+  - The `build-collection` console script is now provided by OpenFisca-Data-Manager (same name and options).
+  - Extras: `matching` → `OpenFisca-Policy[matching]`, `sas` → `OpenFisca-Data-Manager[sas]`; `casd` and `dev` kept.
+  - Behaviour differences: see the "Version 7.0" section of the README (logger names, test configuration directory, removed test helpers and COICOP assets location).
+
 # 6.7.1
 
 * Bug fix (no API change)

@@ -1,19 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.policy.coicop import ...
-"""
+from openfisca_survey_manager._compat import install
 
-import warnings
-from importlib import import_module
-
-_policy_coicop = import_module("openfisca_survey_manager.policy.coicop")
-
-warnings.warn(
-    "openfisca_survey_manager.coicop is deprecated and will be removed in a future version. "
-    "Prefer: from openfisca_survey_manager.policy.coicop import ...",
-    DeprecationWarning,
-    stacklevel=2,
-)
-
-__all__ = [name for name in dir(_policy_coicop) if not name.startswith("_")]
-globals().update({name: getattr(_policy_coicop, name) for name in __all__})
+install(__name__)

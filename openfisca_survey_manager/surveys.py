@@ -1,8 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.core.survey import Survey, NoMoreDataError.
-"""
+from openfisca_survey_manager._compat import install
 
-from openfisca_survey_manager.core.survey import NoMoreDataError, Survey
-
-__all__ = ["NoMoreDataError", "Survey"]
+install(__name__)

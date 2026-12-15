@@ -1,4 +1,5 @@
-from openfisca_survey_manager.policy.scenarios.abstract_scenario import AbstractSurveyScenario
-from openfisca_survey_manager.policy.scenarios.reform_scenario import ReformScenario
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-__all__ = ["AbstractSurveyScenario", "ReformScenario"]
+from openfisca_survey_manager._compat import install
+
+install(__name__)

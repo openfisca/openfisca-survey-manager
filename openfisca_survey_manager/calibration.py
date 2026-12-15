@@ -1,17 +1,5 @@
-"""Re-export for backward compatibility.
+"""Deprecated OpenFisca-Survey-Manager 7.0 compatibility module (see ``openfisca_survey_manager._compat``)."""
 
-Prefer: from openfisca_survey_manager.policy.calibration import ...
-"""
+from openfisca_survey_manager._compat import install
 
-import warnings
-
-from openfisca_survey_manager.policy.calibration import Calibration
-
-warnings.warn(
-    "openfisca_survey_manager.calibration is deprecated and will be removed in a future version. "
-    "Prefer: from openfisca_survey_manager.policy.calibration import ...",
-    DeprecationWarning,
-    stacklevel=2,
-)
-
-__all__ = ["Calibration"]
+install(__name__)

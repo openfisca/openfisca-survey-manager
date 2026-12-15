@@ -1,3 +1,1 @@
 recursive-include openfisca_survey_manager/config_files_templates *.ini
-include openfisca_survey_manager/tests/data_files/config_template.ini
-recursive-include openfisca_survey_manager/assets *.csv
